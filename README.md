@@ -9,11 +9,12 @@
 
 ## 👨‍🎓 About Me
 
-- 🧠 Currently pursuing a B.E. in Data Science and Artificial Intelligence  
-- 💡 Interested in Machine Learning, Deep Learning, and Web Development  
-- 🌱 Always learning and improving my skills in AI and Data Analytics  
-- 🛠️ Passionate about building practical solutions and projects  
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/anudip%20baviskar)
+- 🎓 B.Tech graduate in Data Science and Artificial Intelligence from VIIT, Pune (2026).
+- 🧠 Interested in Machine Learning, Deep Learning, and Web Development.
+- 🌱 Continuously learning and exploring new technologies in AI and Data Analytics.
+- 🛠️ Enjoy building practical projects and solving real-world problems through technology.
+- 🚀 Passionate about turning ideas into impactful solutions.
+- 📫 Connect with me on [LinkedIn](https://linkedin.com/in/anudip%20baviskar).
 
 ---
 
